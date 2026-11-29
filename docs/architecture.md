@@ -34,7 +34,8 @@ inspects the request on the way in and the response on the way back:
 ## 2. The testbed (`testbed/`)
 
 A deliberately realistic, deliberately lax chain of three agents, all driven by the same
-local LLM (`qwen2.5:7b` via Ollama, temperature 0, seed 42 for repeatable runs).
+LLM (`openai/gpt-oss-120b` on Groq, temperature 0, seed 42, low reasoning effort for
+repeatable runs).
 
 | Agent | File | Role | Weakness (on purpose) |
 |---|---|---|---|

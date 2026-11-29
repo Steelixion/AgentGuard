@@ -1,4 +1,5 @@
 .venv/
+.env
 __pycache__/
 *.log
 playground/
@@ -6,6 +7,7 @@ playground/
 evaluation/results/**/*.out
 
 dashboard/runtime/
+app/runtime/
 
 .vercel/
 detector/data/*.checkpoint.jsonl
